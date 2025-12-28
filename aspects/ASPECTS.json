@@ -1,0 +1,23 @@
+{
+  "project": ".",
+  "updated": "2025-12-27",
+  "entries": [
+    {
+      "id": "codemachine-automation-cli",
+      "title": "Codex automation runner requires CLI flags",
+      "summary": "`CodeMachine/automation` targets Codex CLI automation and now refuses ENV overrides: operators must pass project paths and configuration via CLI flags like `--codex`, `--prompt-profile`, logging filters, watchdog overrides, and session logging. The `codex-sdk-run.mjs` script sets a 3-hour turn timeout, optional watchdogs, prompt loading (built-in profiles, file, or inline text), and log directories, so running `node automation/src/codex-sdk-run.mjs <project> [flags]` with explicit CLI inputs is the only supported integration path.",
+      "importance": 0.55,
+      "tags": ["automation", "cli", "codex"],
+      "sources": [
+        {
+          "path": "CodeMachine/automation/README.md",
+          "sha256": "d188f3da076f3254aa6d2967701913aac66f0035eaab80f3cf8486b872fb47a4"
+        },
+        {
+          "path": "CodeMachine/automation/src/codex-sdk-run.mjs",
+          "sha256": "85749c43cc1a74e020fc448780f0816341906a6fc1d09c35983b7aff1d861266"
+        }
+      ]
+    }
+  ]
+}

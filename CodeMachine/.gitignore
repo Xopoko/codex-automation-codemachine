@@ -1,0 +1,7 @@
+.DS_Store
+/projects/
+aspects/projects/ios/
+/tmp/
+/.vscode/
+node_modules/
+.build/
